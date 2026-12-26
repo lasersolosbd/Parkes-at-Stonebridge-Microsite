@@ -3,6 +3,7 @@ import "./globals.css";
 
 // MERGED METADATA: Keeps your personal title/description, adds SEO & Social sharing data
 export const metadata: Metadata = {
+  metadataBase: new URL("https://parkes-at-stonebridge-microsite.vercel.app"),
   title: "The Parkes at Stonebridge | Mark Solomon – Your Neighbor & Local Expert",
   description:
     "Navy Veteran and Parkes resident since 2019. Your neighbor, your advocate, your local real estate expert in Longmont, CO.",
